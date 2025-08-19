@@ -750,12 +750,14 @@ img {
 .h1 {
   font-size: 4em;
   font-weight: 400;
+  margin-bottom: 42px;
 }
 
 .data__wrapper {
   position: relative;
   display: flex;
   overflow: hidden;
+  margin-bottom: 32px;
 }
 
 .data__btn {
